@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0F2B46" />
+    <meta name="description" content="Mi Trabajo — SaaS de Gestión de RRHH Multi-Sector · 13 sectores · 457 módulos · 100% RGPD" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Mi Trabajo" />
+    <meta property="og:title" content="Mi Trabajo — SaaS RRHH Multi-Sector" />
+    <meta property="og:description" content="Gestión de RRHH para 13 sectores. Fichaje legal sin biometría. 457 módulos. RGPD compliant." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Mi Trabajo — SaaS RRHH Multi-Sector</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: #F1F4F9; overflow: hidden; }
+      #root { width: 100vw; height: 100vh; overflow: hidden; }
+      /* Loading screen */
+      .loader { display: flex; align-items: center; justify-content: center; height: 100vh; background: linear-gradient(135deg, #0F2B46, #1B5E94); flex-direction: column; gap: 16px; }
+      .loader-logo { width: 60px; height: 60px; border-radius: 14px; background: linear-gradient(135deg, #E85D26, #F08050); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; font-size: 22px; animation: pulse 1.5s ease-in-out infinite; }
+      .loader-text { color: rgba(255,255,255,.7); font-size: 14px; }
+      @keyframes pulse { 0%,100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div class="loader">
+        <div class="loader-logo">MT</div>
+        <div class="loader-text">Cargando Mi Trabajo...</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
